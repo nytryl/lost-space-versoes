@@ -1,11 +1,11 @@
 {
-    "version":  "0.5.0",
-    "notes":  "Música para ao abrir o jogo; botão de som corrigido. / Music stops when the game opens; sound button fixed.",
-    "pub_date":  "2026-12-01T13:13:37Z",
+    "version":  "0.5.1",
+    "notes":  "Barra de download sem pulos. / Smoother download bar.",
+    "pub_date":  "2026-12-01T13:52:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2QyZjdFL1lFMVNSN0EzZjNCL0EzTm42YU4wanZPUklYZWtMNWtKVlBseFJJVUxmRlQrUEltWTZzenoxZEtPTnRvU0xPcDJENHRiUENYYXVHZTNTMndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMwODA0CWZpbGU6TG9zdCBTcGFjZV8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKN21WMmNTb3BrT21neTFkTW1TcXQ2cDZGeHFGc0RTSUtORDZWSVZ2RjdxTnVVQzRNUlBobXN1aCsyVDhEd0ZmeXNGbzBONjlXci9Wa1A1TlFhTDFKRHc9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.0/LostSpaceLauncher_0.5.0_20261201151326_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc1VwbVRYZE1iWm5rbFU3a3FML1VTYlh2dlo1cmxUajRTNlQ4WitDY2VkWE43blpCSWd4eDNmd0xvM3lNQ083KzBNMllMK0tOLzJwQTdQN2VCakp4c0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMzMTUyCWZpbGU6TG9zdCBTcGFjZV8wLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKVTNBUUN4RmNoZktJREkrb0pmckxKT3Z6WGxCVHEzdzlpZ1dxQTg2ODJWVE9NSDJhSGdHT09pdjU4Nmg5eVVMYk5EWUYzNlVyNStUcUdDempHbmFzREE9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.1/LostSpaceLauncher_0.5.1_20261201155233_setup.exe"
                                          }
                   }
 }
