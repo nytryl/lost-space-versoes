@@ -1,0 +1,11 @@
+{
+    "version":  "0.4.0",
+    "notes":  "Atualização automática do launcher, status do servidor e notícias.",
+    "pub_date":  "2026-12-01T08:34:52Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc1pQVmhSV2RIaWJjbWVPN0VybjYycXBLQ3lZczNwZ0dUUVFjZXc0Nk02amF0M1FIbXB0MEZJYjlBRGZnSDA1TGFjVS8xQ2pLUHowazFCTURjM2lqSndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0MDg2CWZpbGU6TG9zdCBTcGFjZV8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKbktYc09aMlhxQlo4c1psZEtkZFVQWWt1cnpGdGRMamhWT3hpR2UzQmhNN0xIVVh4N3JHTVpHcll4emNwRVErSDNoZDdZOG9NWUtpb3RFQWNtUzBhQVE9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.4.0/LostSpaceLauncher_0.4.0_20261201103447_setup.exe"
+                                         }
+                  }
+}
