@@ -1,11 +1,11 @@
 {
-    "version":  "0.5.1",
-    "notes":  "Barra de download sem pulos. / Smoother download bar.",
-    "pub_date":  "2026-12-01T13:52:38Z",
+    "version":  "0.5.2",
+    "notes":  "Atualização do launcher corrigida, notícias e notas dentro do launcher, status estável. / Fixed launcher updates, news and notes inside the launcher, stable status.",
+    "pub_date":  "2026-12-01T14:43:35Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc1VwbVRYZE1iWm5rbFU3a3FML1VTYlh2dlo1cmxUajRTNlQ4WitDY2VkWE43blpCSWd4eDNmd0xvM3lNQ083KzBNMllMK0tOLzJwQTdQN2VCakp4c0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMzMTUyCWZpbGU6TG9zdCBTcGFjZV8wLjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKVTNBUUN4RmNoZktJREkrb0pmckxKT3Z6WGxCVHEzdzlpZ1dxQTg2ODJWVE9NSDJhSGdHT09pdjU4Nmg5eVVMYk5EWUYzNlVyNStUcUdDempHbmFzREE9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.1/LostSpaceLauncher_0.5.1_20261201155233_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2Z2Q0tEbjVjcWhFaFVWaTVJNjdKSUtZRzlrNGdhS3dnZmhLTEhwalBhNEozdWQxSTZaU2d5TWtVUFk2N29FZlJJdlpkd2l4ZjIrK0hEcElWUkFGWlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM2MjA3CWZpbGU6TG9zdCBTcGFjZV8wLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIKUzU0YkNaelVsQlVEaVVNVis3OVEwUlk4RXFsNTkvdlpJUXpRMlVqbldXL3NtMXRwdGlzLzNJQmkzMmM2Wmg2QUJET016QXU2RlVhU29BUUovRmJpQUE9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.2/LostSpaceLauncher_0.5.2_20261201164328_setup.exe"
                                          }
                   }
 }
