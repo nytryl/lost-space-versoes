@@ -1,11 +1,11 @@
 {
-    "version":  "0.4.5",
-    "notes":  "Atualização automática do launcher, status do servidor e notícias.",
-    "pub_date":  "2026-12-01T08:47:31Z",
+    "version":  "0.4.6",
+    "notes":  "Reabre sozinho depois de atualizar.",
+    "pub_date":  "2026-12-01T09:03:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2NBRWNZWkxiVU1FbFd5S1NaVStmVVlNMjlyNm9KTlN0aW15c1lnNnlVUVBXRlRVSGZHellmVU9DbUNrYVU4VnlXbUw0Q0pzNFNTVVVZSG9hdlNjbHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0ODQ0CWZpbGU6TG9zdCBTcGFjZV8wLjQuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjUKdk9SR0tsSkdEMDNrRmdvZ1R5cFR3dVVnVktvU1d1V09ybDhmM01ubFVhUjlwTmY1cDhXdm5VcFZzL2lkM2RRQkhFUnhSUDRYWks0MFplYjZxWTUzQ0E9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.4.5/LostSpaceLauncher_0.4.5_20261201104726_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2FjeWwyZmx3UnMzVU5nU2pvdVZ5MzVKaHR5MzhSRyswZlUySUE5V2hvMUg1TG5DR0ZXbGYxamdQYjRuSWFKYkowcjhGNEd6WkQwZDFQajd1ckFWTFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE1Nzg5CWZpbGU6TG9zdCBTcGFjZV8wLjQuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYKaWRkRVhhV1V2blp0OFhOa2FqTGc3bE5MN1JHOXRRT1ZZM01rNTFEd0xmUzAyZ1Zidmpla0pKR3dhS1dPa0RETHVSR3QxQzdkNjhkUW1BMG45VkxpRHc9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.4.6/LostSpaceLauncher_0.4.6_20261201110310_setup.exe"
                                          }
                   }
 }
