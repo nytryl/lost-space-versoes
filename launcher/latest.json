@@ -1,11 +1,11 @@
 {
-    "version":  "0.4.7",
-    "notes":  "Atualização automática do launcher, status do servidor e notícias.",
-    "pub_date":  "2026-12-01T09:04:50Z",
+    "version":  "0.5.0",
+    "notes":  "Música para ao abrir o jogo; botão de som corrigido. / Music stops when the game opens; sound button fixed.",
+    "pub_date":  "2026-12-01T13:13:37Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2Y4WFNCVU42QnpkUGhmS2lFYUtZT0wyeEFKaVJCOTF2UXZxS3BqSmpmK2E4Y2N2SGZ5YjArMThrcFU4UkQ1Zk5XblRBYWJqMGpKMThVUmEwaXg0endBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE1ODg0CWZpbGU6TG9zdCBTcGFjZV8wLjQuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjcKdEpOOUQ0eTlwbWtCOWV6Qm1pLzFmS2c2NlVBeDF0cVBZajJsem9UV0ErelJUWnMvZGZ6VHNIYW1Ob3U3YlRDaysrajkxS0hidmRzOVc4N2ZWSDVLQWc9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.4.7/LostSpaceLauncher_0.4.7_20261201110445_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2QyZjdFL1lFMVNSN0EzZjNCL0EzTm42YU4wanZPUklYZWtMNWtKVlBseFJJVUxmRlQrUEltWTZzenoxZEtPTnRvU0xPcDJENHRiUENYYXVHZTNTMndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMwODA0CWZpbGU6TG9zdCBTcGFjZV8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKN21WMmNTb3BrT21neTFkTW1TcXQ2cDZGeHFGc0RTSUtORDZWSVZ2RjdxTnVVQzRNUlBobXN1aCsyVDhEd0ZmeXNGbzBONjlXci9Wa1A1TlFhTDFKRHc9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.0/LostSpaceLauncher_0.5.0_20261201151326_setup.exe"
                                          }
                   }
 }
