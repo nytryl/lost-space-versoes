@@ -1,11 +1,11 @@
 {
-    "version":  "0.5.2",
-    "notes":  "Atualização do launcher corrigida, notícias e notas dentro do launcher, status estável. / Fixed launcher updates, news and notes inside the launcher, stable status.",
-    "pub_date":  "2026-12-01T14:43:35Z",
+    "version":  "0.5.3",
+    "notes":  "O servidor em segundo plano não trava mais o botão JOGAR. / The background server no longer locks the PLAY button.",
+    "pub_date":  "2026-12-02T07:33:25Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2Z2Q0tEbjVjcWhFaFVWaTVJNjdKSUtZRzlrNGdhS3dnZmhLTEhwalBhNEozdWQxSTZaU2d5TWtVUFk2N29FZlJJdlpkd2l4ZjIrK0hEcElWUkFGWlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM2MjA3CWZpbGU6TG9zdCBTcGFjZV8wLjUuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjIKUzU0YkNaelVsQlVEaVVNVis3OVEwUlk4RXFsNTkvdlpJUXpRMlVqbldXL3NtMXRwdGlzLzNJQmkzMmM2Wmg2QUJET016QXU2RlVhU29BUUovRmJpQUE9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.2/LostSpaceLauncher_0.5.2_20261201164328_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM0NITjlTNzNXc2NYZGdaVGpRdnFid210N2dxWWxsY0NWVjJlWVZVZzRoN0FKYlZpNDl1bHZmRDdEOVhETWJsMGh3dnE2TnlYSWtUOFo3UGFETXJQM2NDcjBPQ3paZ0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk2Nzk5CWZpbGU6TG9zdCBTcGFjZV8wLjUuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjMKOUZNOUhyYU44OWdhQ29Yb29aamJVQ2pqWEZhdUFRK1FwNUw4Ym0zNThDYXBkQ1I3d1RIMGZIK0RKZ3lDYVdTUE83ZW5Rd2xya3E0S3JNRHJDcTVEQlE9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-space-versoes/releases/download/launcher-0.5.3/LostSpaceLauncher_0.5.3_20261202093320_setup.exe"
                                          }
                   }
 }
